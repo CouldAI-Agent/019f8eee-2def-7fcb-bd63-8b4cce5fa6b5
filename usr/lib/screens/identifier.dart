@@ -45,7 +45,7 @@ class _IdentifierScreenState extends State<IdentifierScreen> {
           Center(
             child: Container(
               width: double.infinity,
-              maxHeight: 400,
+              constraints: const BoxConstraints(maxHeight: 400),
               constraints: const BoxConstraints(maxWidth: 600),
               padding: const EdgeInsets.all(32),
               decoration: BoxDecoration(
